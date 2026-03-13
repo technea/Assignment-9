@@ -1,7 +1,7 @@
 {
-  "name": "user-management",
+  "name": "assignment-9-lms",
   "version": "1.0.0",
-  "description": "user-management",
+  "description": "Assignment 9: Learning Management System",
   "license": "ISC",
   "author": "",
   "type": "module",
