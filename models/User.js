@@ -13,6 +13,16 @@ const userSchema = new Schema({
         lowercase: true,
         match: [/^\w+([\.-]?\w+)*@\w+([\.-]?\w+)*(\.\w{2,3})+$/, 'Please fill a valid email address']
     },
+    password: {
+        type: String,
+        required: [true, "Please enter your password"],
+        min: [6, "Password must be at least 6 characters long"]
+    },
+    roles: {
+        type: String,
+        enum: ["admin", "instructor", "student"],
+        default: "student"
+    },
     age: {
         type: Number,
         required: [true, "Please enter your age"],
